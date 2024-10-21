@@ -17,3 +17,5 @@ Random Thoughts
 
 We all are sleeping persons.  
 danger have its own sensitivity.  
+Start with innocent habits to start getting awake and do with awareness.  
+Awake.  
