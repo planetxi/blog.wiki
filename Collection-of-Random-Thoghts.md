@@ -14,3 +14,6 @@ Random Thoughts
 - unconscious
 - collective unconscious
 - cosmic unconscious
+
+We all are sleeping persons.  
+danger have its own sensitivity.  
