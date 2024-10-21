@@ -6,7 +6,7 @@ Random Thoughts
 - imperfect ideas.
 - 
 
-7 Types of Mind (human minds are 7 story
+7 Types of Mind (human minds are 7 story building)
 - cosmic conscious
 - collective conscious
 - super conscious
