@@ -10,12 +10,15 @@ Random Thoughts
 - cosmic conscious
 - collective conscious
 - super conscious
-- conscious -  in which we live
+- conscious - in which we live
 - unconscious
 - collective unconscious
 - cosmic unconscious
 
-We all are sleeping persons.  
-danger have its own sensitivity.  
-Start with innocent habits to start getting awake and do with awareness.  
-Awake.  
+Thoughts on upper points
+* We all are sleeping persons.  
+* danger have its own sensitivity.  
+* Start with innocent habits to start getting awake and do with awareness.  
+* Awake.  
+* do we know what is sleep?
+*  
