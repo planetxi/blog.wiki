@@ -1,0 +1,16 @@
+Welcome to the blog wiki!
+
+`A collection of thoughts without the source`
+
+Random Thoughts
+- imperfect ideas.
+- 
+
+7 Types of Mind (human minds are 7 story
+- cosmic conscious
+- collective conscious
+- super conscious
+- conscious -  in which we live
+- unconscious
+- collective unconscious
+- cosmic unconscious
